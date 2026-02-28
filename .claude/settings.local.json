@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm view npm version)",
+      "Bash(npm install -g npm@latest)",
+      "Bash(npm view npm@10 version)",
+      "Bash(npm install -g npm@10.9.4)",
+      "Bash(cp -r /tmp/vite-scaffold/. /Users/stevenmlodzianoski/projects/react-vite-template/ && ls /Users/stevenmlodzianoski/projects/react-vite-template)",
+      "Bash(npm install 2>&1)",
+      "Bash(npm install tailwindcss @tailwindcss/vite 2>&1)",
+      "Bash(which node && node --version && command -v nvm && command -v brew)",
+      "Bash(source ~/.nvm/nvm.sh && nvm ls-remote --lts | tail -10)",
+      "Bash(source ~/.nvm/nvm.sh && nvm install 22 && nvm use 22 && nvm alias default 22)"
+    ]
+  }
+}
